@@ -1,0 +1,111 @@
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-family: 'Inter', sans-serif;
+}
+
+[data-bs-theme="dark"] body { background-color: #080808; color: #f8f9fa; }
+[data-bs-theme="light"] body { background-color: #f0f2f5; color: #1a1a1a; }
+
+.navbar {
+    background-color: var(--bs-body-bg);
+    border-bottom: 2px solid #ffc107;
+    backdrop-filter: blur(15px);
+    z-index: 1000;
+}
+
+/* Ajuste de margem superior para o conteúdo */
+.main-content {
+    margin-top: 80px;
+}
+
+/* Grid de 5 colunas no PC */
+@media (min-width: 992px) {
+    .col-lg-2-4 {
+        flex: 0 0 auto;
+        width: 20%;
+    }
+}
+
+/* CARD SEM ESPAÇOS VAZIOS */
+.card {
+    border-radius: 8px;
+    transition: all 0.25s ease;
+    background: var(--bs-body-bg);
+    border: 1px solid rgba(128, 128, 128, 0.1) !important;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4) !important;
+    border-color: #ffc107 !important;
+}
+
+/* IMAGEM PERFEITA - ASPECT RATIO MODERNO */
+.card-img-top {
+    width: 100%;
+    aspect-ratio: 2 / 3; /* Proporção de capa de jogo */
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    background: #1a1a1a;
+}
+
+.card-img-wrapper {
+    position: relative;
+}
+
+.category-badge {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: #ffc107;
+    color: #000;
+    font-size: 0.6rem;
+    padding: 1px 6px;
+    border-radius: 3px;
+    font-weight: 900;
+    z-index: 2;
+}
+
+.avg-price {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    background: #198754;
+    color: white;
+    padding: 1px 8px;
+    border-radius: 10px;
+    font-size: 0.7rem;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.game-title {
+    font-size: 0.8rem;
+    font-weight: 700;
+    margin: 0;
+    padding: 8px 8px 4px 8px;
+}
+
+.store-links {
+    display: flex;
+    justify-content: space-around;
+    padding: 8px;
+    background: rgba(128, 128, 128, 0.05);
+}
+
+.store-icon {
+    font-size: 1.1rem;
+    transition: transform 0.2s;
+}
+
+.store-icon:hover {
+    transform: scale(1.2);
+}
+
+.category-btn {
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-radius: 20px;
+}
